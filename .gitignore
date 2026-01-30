@@ -1,0 +1,17 @@
+#Dependances
+node_modules/
+.pnp
+.pnp.js
+
+#Environnement
+.env
+.env.local
+
+#Build
+dist/
+build/
+
+#Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
